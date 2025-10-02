@@ -1,0 +1,76 @@
+﻿@{
+    ViewData["Title"] = "Master Data Kategori";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="card card-primary">
+    <div class="card-header">
+        <h3 class="card-title">Master Data Kategori</h3>
+        <div class="card-tools">
+            <button class="btn btn-success btn-sm" data-toggle="modal" data-target="#modalKategori">
+                <i class="fas fa-plus"></i> Tambah Kategori
+            </button>
+        </div>
+    </div>
+    <div class="card-body">
+        <table id="tblKategori" class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Tipe</th>
+                    <th>Nama</th>
+                    <th>Deskripsi</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="modalKategori">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="formKategori">
+                <div class="modal-header"><h5 class="modal-title">Form Kategori</h5></div>
+                <div class="modal-body">
+                    <input type="hidden" id="kategoriIndex" />
+                    <div class="form-group">
+                        <label>Tipe</label>
+                        <select id="tipe" class="form-control">
+                            <option value="income">Income</option>
+                            <option value="expense">Expense</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Nama</label>
+                        <input type="text" id="nama" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                        <label>Deskripsi</label>
+                        <textarea id="deskripsi" class="form-control"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Status</label>
+                        <select id="status" class="form-control">
+                            <option value="active">Active</option>
+                            <option value="not active">Not Active</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Simpan</button>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Batal</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap4.min.js"></script>
+    <script src="~/js/kategori.js"></script>
+}
+    

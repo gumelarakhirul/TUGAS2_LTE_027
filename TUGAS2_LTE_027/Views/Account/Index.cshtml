@@ -1,0 +1,33 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Login</title>
+    <link rel="stylesheet" href="~/plugins/fontawesome-free/css/all.min.css" />
+    <link rel="stylesheet" href="~/dist/css/adminlte.min.css" />
+</head>
+<body class="hold-transition login-page">
+    <div class="login-box">
+        <div class="card card-outline card-primary">
+            <div class="card-header text-center"><b>Login</b> AdminLTE</div>
+            <div class="card-body">
+                <form method="post">
+                    <div class="input-group mb-3">
+                        <input type="text" name="username" class="form-control" placeholder="Username" required />
+                        <div class="input-group-append"><div class="input-group-text"><span class="fas fa-user"></span></div></div>
+                    </div>
+                    <div class="input-group mb-3">
+                        <input type="password" name="password" class="form-control" placeholder="Password" required />
+                        <div class="input-group-append"><div class="input-group-text"><span class="fas fa-lock"></span></div></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+                </form>
+                <p class="text-danger mt-2">@ViewBag.Error</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
